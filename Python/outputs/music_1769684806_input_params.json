@@ -1,0 +1,47 @@
+{
+    "format": "wav",
+    "lora_name_or_path": "none",
+    "lora_weight": 1.0,
+    "task": "text2music",
+    "prompt": "90 bpm, Heavy Bass, Drums, Synthesizers, Confident Flow, Overcoming Struggles",
+    "lyrics": "[Verse 1]\nI was running through the streets, trying to survive\nFrom poverty to prosperity, I had to stay alive\nI faced many struggles, but I never gave up the fight\nI kept pushing forward, day and night\n\n[Chorus]\nI'm on the rise, I won't apologize\nI'm making moves, got my eyes on the prize\nI'm overcoming struggles, I'm breaking the chains\nI'm on the path to success, and I won't be restrained",
+    "audio_duration": 30,
+    "infer_step": 60,
+    "guidance_scale": 15,
+    "scheduler_type": "euler",
+    "cfg_type": "apg",
+    "omega_scale": 10,
+    "guidance_interval": 0.5,
+    "guidance_interval_decay": 0.0,
+    "min_guidance_scale": 3.0,
+    "use_erg_tag": true,
+    "use_erg_lyric": true,
+    "use_erg_diffusion": true,
+    "oss_steps": [],
+    "timecosts": {
+        "preprocess": 1.311506986618042,
+        "diffusion": 419.13991808891296,
+        "latent2audio": 8.3257417678833
+    },
+    "actual_seeds": [
+        2230376491
+    ],
+    "retake_seeds": [
+        2525221513
+    ],
+    "retake_variance": 0.5,
+    "guidance_scale_text": 0.0,
+    "guidance_scale_lyric": 0.0,
+    "repaint_start": 0,
+    "repaint_end": 0,
+    "edit_n_min": 0.0,
+    "edit_n_max": 1.0,
+    "edit_n_avg": 1,
+    "src_audio_path": null,
+    "edit_target_prompt": null,
+    "edit_target_lyrics": null,
+    "audio2audio_enable": false,
+    "ref_audio_strength": 0.5,
+    "ref_audio_input": null,
+    "audio_path": "C:/AIMusicApp/Python/outputs\\music_1769684806.wav"
+}

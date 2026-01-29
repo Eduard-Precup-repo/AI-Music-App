@@ -1,0 +1,44 @@
+# === IDEs & OS ===
+.idea/
+.vscode/
+*.swp
+*.iws
+*.iml
+*.ipr
+.DS_Store
+Thumbs.db
+
+# === BACKEND (Spring Boot) ===
+**/target/
+**/.mvn/
+**/application.yml
+**/application.properties
+HELP.md
+# Maven wrapper files
+**/.mvn/wrapper/
+
+# === FRONTEND (React) ===
+**/node_modules/
+**/build/
+**/dist/
+**/coverage/
+.pnp/
+.pnp.js
+**/.env*
+
+# === AI SERVICE (Python) ===
+**/venv/
+**/env/
+**/ENV/
+**/__pycache__/
+**/.env
+**/.pytest_cache/
+**/requirements.txt.bak
+*.pyc
+*.pyo
+*.pyd
+
+# === LOGS & OTHER ===
+*.log
+*.sqlite
+.DS_Store

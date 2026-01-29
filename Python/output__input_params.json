@@ -1,0 +1,47 @@
+{
+    "format": "wav",
+    "lora_name_or_path": "none",
+    "lora_weight": 1.0,
+    "task": "text2music",
+    "prompt": "Nu Metal, Aggressive, Fast-Paced, Heavy Guitars, Double Bass Drums, Screaming Vocals, Dark, Intense, Chaotic",
+    "lyrics": "[verse]\nIn the depths of my soul, there's a fire that burns\nA flame that flickers, with a passion that yearns\nTo break free from the chains, that bind me to the ground\nAnd rise up, with a fury, that's never been found\n\n[chorus]\nI'm rising up, with a scream in my voice\nI'm taking back, what's been taken by choice\nI'm burning down, the walls that confine\nI'm unleashing hell, and I'm feeling alive\n\n[bridge]\nI'm a force to be reckoned with, I'm a storm in the night\nI'm a reckless abandon, of all that's right\nI'm a chaotic mess, of emotions and pain\nBut I'm rising up, and I'm breaking the chain",
+    "audio_duration": 30,
+    "infer_step": 60,
+    "guidance_scale": 15,
+    "scheduler_type": "euler",
+    "cfg_type": "apg",
+    "omega_scale": 10,
+    "guidance_interval": 0.5,
+    "guidance_interval_decay": 0,
+    "min_guidance_scale": 3,
+    "use_erg_tag": true,
+    "use_erg_lyric": true,
+    "use_erg_diffusion": true,
+    "oss_steps": [],
+    "timecosts": {
+        "preprocess": 1.062098503112793,
+        "diffusion": 467.1280326843262,
+        "latent2audio": 5.200763463973999
+    },
+    "actual_seeds": [
+        2995062861
+    ],
+    "retake_seeds": [
+        2655394253
+    ],
+    "retake_variance": 0.5,
+    "guidance_scale_text": 0.0,
+    "guidance_scale_lyric": 0.0,
+    "repaint_start": 0,
+    "repaint_end": 0,
+    "edit_n_min": 0.0,
+    "edit_n_max": 1.0,
+    "edit_n_avg": 1,
+    "src_audio_path": null,
+    "edit_target_prompt": null,
+    "edit_target_lyrics": null,
+    "audio2audio_enable": false,
+    "ref_audio_strength": 0.5,
+    "ref_audio_input": null,
+    "audio_path": "C:\\Licenta 2025-2026\\Python\\output_.wav"
+}

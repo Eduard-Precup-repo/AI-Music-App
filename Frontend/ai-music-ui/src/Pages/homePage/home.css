@@ -1,0 +1,92 @@
+.main-container {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    background-image: url('../../../public/background.png');
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.content-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.title {
+    font-weight: bold;
+    font-size: 48px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: yellow;
+    padding: 3.5rem;
+    text-align: center;
+}
+
+.audio-player-zone {
+    background-color: #333;
+    padding: 1.2rem;
+    margin: 1rem 24rem;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid #444;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.audio-player-zone p {
+    color: #00d1ff;
+    font-size: 0.9rem;
+    margin-bottom: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Container to hold the audio element and the heart button side-by-side */
+.player-controls-container {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 15px;
+}
+
+.audio-player-zone audio {
+    flex-grow: 1;
+    height: 40px;
+}
+
+.heart-button {
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    transition: transform 0.2s ease, filter 0.2s ease;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    filter: grayscale(100%) brightness(1.5);
+    color: red;
+}
+
+.heart-button:hover {
+    transform: scale(1.2);
+    filter: grayscale(0%) brightness(1);
+}
+
+.heart-button:active {
+    transform: scale(0.9);
+}
+
+.restricted-access {
+    opacity: 0.6;
+}
+
+.login-hint {
+    color: black;
+    font-size: 0.8rem;
+    text-align: center;
+    margin-top: 5px;
+}

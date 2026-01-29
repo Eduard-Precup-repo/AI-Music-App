@@ -1,0 +1,54 @@
+.chat-bar-container {
+    padding: 0rem 24rem;
+    background-color: transparent;
+}
+
+.chat-bar-form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: whitesmoke;
+    border-radius: 24px;
+    padding: 0.7rem 0.7rem;
+}
+
+.chat-input {
+    flex: 1;
+    border: none;
+    background: transparent;
+    padding: 0.5rem 0.75rem;
+    outline: none;
+    font-size: 16px;
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    color: darkblue;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    transition: color 0.2s;
+}
+
+.icon-btn:hover {
+    color: blueviolet;
+}
+
+.send-btn {
+    background-color: blueviolet;
+    color: goldenrod;
+    border: none;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.send-btn:disabled {
+    background-color: grey;
+    cursor: not-allowed;
+}

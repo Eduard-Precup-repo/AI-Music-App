@@ -1,0 +1,12 @@
+.button {
+    text-align: center;
+    background-color: blueviolet;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 16px;
+    color: gold;
+    font-weight: 500;
+    font-size: 16px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    cursor: pointer;
+}
